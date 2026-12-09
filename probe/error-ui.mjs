@@ -43,6 +43,10 @@ await page.goto(`https://www.youtube.com/watch?v=${VID}&hl=zh-CN`, { waitUntil: 
 await page.waitForTimeout(2500);
 await page.evaluate(() => document.querySelector('ytd-comments#comments')?.scrollIntoView({ block: 'start' }));
 for (let i = 0; i < 4; i++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(700); }
+await page.evaluate(() => {
+  const btn = document.querySelector('ytd-comments ytd-comment-view-model .translate-button tp-yt-paper-button');
+  btn?.click();
+});
 await page.waitForFunction(() => document.querySelectorAll('.ytn-box[data-state="error"]').length > 0, null, { timeout: 20000 }).catch(() => {});
 await page.waitForTimeout(800);
 

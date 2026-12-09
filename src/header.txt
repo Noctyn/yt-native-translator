@@ -1,0 +1,22 @@
+// ==UserScript==
+// @name         YouTube 评论区原生翻译（免 API Key）
+// @name:en      YouTube Native Comment Translator
+// @namespace    https://github.com/Noctyn/yt-native-translator
+// @homepageURL  https://github.com/Noctyn/yt-native-translator
+// @supportURL   https://github.com/Noctyn/yt-native-translator/issues
+// @updateURL    https://raw.githubusercontent.com/Noctyn/yt-native-translator/main/yt-native-translator.user.js
+// @downloadURL  https://raw.githubusercontent.com/Noctyn/yt-native-translator/main/yt-native-translator.user.js
+// @version      0.3.0
+// @description  复用 YouTube 网页端自带的评论翻译接口，免第三方 API Key 与自建代理：悬停即译、滚动自动翻译、译文/双语/原文一键切换，本地缓存 + 三款外观。
+// @description:en Translate YouTube comments using YouTube native translation service without third-party API keys. Supports hover/scroll auto-translation, bilingual view, and local cache.
+// @author       Noctyn
+// @license      MIT
+// @match        https://www.youtube.com/*
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_addStyle
+// @grant        GM_registerMenuCommand
+// @grant        GM_addValueChangeListener
+// @run-at       document-idle
+// @noframes
+// ==/UserScript==

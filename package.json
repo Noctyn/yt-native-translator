@@ -1,10 +1,13 @@
 {
   "name": "yt-native-translator",
-  "version": "0.1.0",
+  "version": "0.3.0",
   "private": true,
   "description": "YouTube 评论区原生翻译油猴脚本，以及用于逆向/验证的 cURL + patchright 探针",
   "type": "module",
   "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node --test test/*.test.mjs",
     "watch": "node probe/capture3.mjs",
     "verify": "node probe/verify.mjs",
     "theme": "node probe/themetest.mjs",

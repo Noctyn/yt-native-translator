@@ -156,10 +156,10 @@ for (const part of fs.readFileSync(path.join(HERE, 'cookies.txt'), 'utf8').trim(
 
 const SCENARIOS = {
   baseline: { withScript: false, seed: false, steps: 14, wait: 650 },
-  'auto-bilingual': { withScript: true, cfg: { autoTranslate: true, hover: true, mode: 'bilingual', style: 'quote', takeoverNative: true }, steps: 14, wait: 650 },
-  'auto-translation': { withScript: true, cfg: { autoTranslate: true, hover: false, mode: 'translation', style: 'quote', takeoverNative: true }, steps: 14, wait: 650 },
+  'auto-bilingual': { withScript: true, cfg: { autoTranslate: true, hover: true, mode: 'bilingual', style: 'soft', takeoverNative: true }, steps: 14, wait: 650 },
+  'auto-translation': { withScript: true, cfg: { autoTranslate: true, hover: false, mode: 'translation', style: 'soft', takeoverNative: true }, steps: 14, wait: 650 },
   'visible-all': { withScript: true, cfg: { autoTranslate: false, hover: false, mode: 'bilingual' }, steps: 12, wait: 650, hotkey: true },
-  'auto-long': { withScript: true, cfg: { autoTranslate: true, hover: false, mode: 'bilingual', style: 'quote', takeoverNative: true }, steps: 40, wait: 450 },
+  'auto-long': { withScript: true, cfg: { autoTranslate: true, hover: false, mode: 'bilingual', style: 'soft', takeoverNative: true }, steps: 40, wait: 450 },
   'baseline-long': { withScript: false, seed: false, steps: 40, wait: 450 },
 };
 
